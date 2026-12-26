@@ -2,7 +2,7 @@ from pybricks.hubs import PrimeHub
 from pybricks.pupdevices import Motor, ColorSensor, UltrasonicSensor, ForceSensor
 from pybricks.parameters import Button, Color, Direction, Port, Side, Stop
 from pybricks.robotics import DriveBase
-from pybricks.tools import wait, StopWatch, 
+from pybricks.tools import wait, StopWatch
 from Setup import hub, robot, right_attachment, left_attachment
 
 def run_mission():
@@ -11,6 +11,7 @@ def run_mission():
     robot.straight(700)
     robot.arc(radius=-140, angle=22)
     robot.arc(radius=140, angle=22)
+    #We extent the roots here
     right_attachment.run_angle(speed=1000, rotation_angle=-600)
     robot.straight(115) 
     #we are in posision here

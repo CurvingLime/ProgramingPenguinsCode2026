@@ -2,7 +2,7 @@ from pybricks.hubs import PrimeHub
 from pybricks.pupdevices import Motor, ColorSensor, UltrasonicSensor, ForceSensor
 from pybricks.parameters import Button, Color, Direction, Port, Side, Stop
 from pybricks.robotics import DriveBase
-from pybricks.tools import wait, StopWatch, 
+from pybricks.tools import wait, StopWatch
 from Setup import hub, right_attachment, left_attachment, robot
 
 def run_mission():
@@ -15,8 +15,9 @@ def run_mission():
     left_attachment.run_angle(speed=500, rotation_angle=500)
     left_attachment.run_angle(speed=1000, rotation_angle=-200)
     left_attachment.run_angle(speed=1000, rotation_angle=-300, wait=False)
-    right_attachment.run_angle(rotation_angle=200, speed=200, wait=False)
-    robot.straight(210)
+    robot.straight(50)
+    right_attachment.run_angle(rotation_angle=200, speed=100, wait=False)
+    robot.straight(160)
     robot.arc(radius=250, angle=30)   
     # robot.straight(40)
     
